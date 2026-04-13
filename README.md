@@ -27,10 +27,9 @@ Nesta versão do projeto, foram explorados recursos avançados da linguagem:
 3.  **Híbrido:** Funções que misturam ambos os tipos de argumentos para maior flexibilidade.
 4.  **Estruturas de Dados:** Uso intensivo de Listas e Dicionários para simular um banco de dados em memória.
 
-## 🚀 Como Executar
+## ✍️ Créditos
+Este projeto foi desenvolvido integralmente por:
 
-1. Certifique-se de ter o Python instalado em sua máquina.
-2. Clone este repositório ou copie o código para um arquivo chamado `sistema_bancario.py`.
-3. Abra o terminal e execute:
-   ```bash
-   python sistema_bancario.py
+#### Washington Fontana Netto
+
+#### ⭐ Desenvolvido para fins acadêmicos.
